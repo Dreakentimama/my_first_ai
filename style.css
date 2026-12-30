@@ -14,5 +14,13 @@ main { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: .7
 .error { align-self: center; color: #b91c1c; font-size: .9rem; }
 form { display: flex; align-items: flex-end; gap: .5rem; padding: .75rem 1rem 1rem; }
 textarea { flex: 1; resize: none; max-height: 8rem; field-sizing: content; }
+#status { font-size: .75rem; color: #6b7280; white-space: nowrap; }
+#status::before { content: "\25CF "; }
+#status.ok { color: #15803d; }
+#status.bad { color: #b91c1c; }
+.thinking { display: block; max-height: 6rem; overflow: hidden; margin-bottom: .3rem;
+  font-style: italic; font-size: .85rem; color: #6b7280;
+  display: flex; flex-direction: column; justify-content: flex-end; transition: all .4s; }
+.thinking.done { max-height: 0; margin: 0; opacity: 0; }
 button { background: #2563eb; border-color: #2563eb; color: #fff; cursor: pointer; }
 button:disabled { opacity: .5; cursor: default; }

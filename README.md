@@ -1,6 +1,6 @@
 # my_first_ai
 
-A simple chat assistant for a small business, in English.
+A simple chat assistant for a small business, in English. It shows whether the API is connected, and shows a short thinking summary that folds away when the reply arrives.
 
 ## Screenshots
 Example conversation with sample replies.
