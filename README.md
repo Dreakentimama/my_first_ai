@@ -2,6 +2,13 @@
 
 A simple chat assistant for a small business, in English.
 
+## Screenshots
+Example conversation with sample replies.
+
+| Desktop | Phone |
+|---|---|
+| <img src="screenshots/chat-desktop.png" alt="Chat on a desktop screen" width="520"> | <img src="screenshots/chat-phone.png" alt="Chat on a phone screen" width="220"> |
+
 ## Run it
     python -m http.server
 
